@@ -1,0 +1,28 @@
+{
+  "name": "Linux PC",
+  "image": "lscr.io/linuxserver/webtop:debian-xfce",
+
+  "overrideCommand": false,
+
+  "containerEnv": {
+    "PUID": "1000",
+    "PGID": "1000",
+    "TZ": "Asia/Kathmandu"
+  },
+
+  "remoteUser": "abc",
+  "updateRemoteUserUID": false,
+
+  "runArgs": [
+    "--shm-size=1gb"
+  ],
+
+  "forwardPorts": [3000],
+
+  "portsAttributes": {
+    "3000": {
+      "label": "Linux Desktop (Selkies)",
+      "protocol": "http"
+    }
+  }
+}
